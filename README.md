@@ -30,16 +30,3 @@ lib/
 
 Aula10_Codigo.dart              # Arquivo original (mantido como referência)
 ```
-
-## Funcionalidades
-- Exibe cidade, ícone do clima, temperatura e descrição.
-- Botão “Atualizar Clima” simula uma chamada e atualiza os dados.
-- Botão “Buscar Nova Cidade” troca os dados para um exemplo simples.
-
-## Motivação da refatoração
-- Componentes pequenos são mais fáceis de testar e reutilizar.
-- Separação clara das responsabilidades (átomos → moléculas → organismo → página).
-- Manutenção e evolução do layout ficam mais simples.
-
----
-Projeto educacional focado em organização de UI no Flutter.
